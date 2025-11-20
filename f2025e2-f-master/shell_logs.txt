@@ -1,0 +1,500 @@
+   18  git clone git@github.com:victoriareddy/masterybeta.git
+   19  mkdir profiency
+   20  mkdir proficiency
+   21  cd proficiency
+   22  pwd
+   23  git clone git@github.com:victoriareddy/masteryalpha.git
+   24  cd proficiency
+   25  pwd
+   26  git clone git@github.com:victoriareddy/masterye.git
+   27  touch ~/.gdbinit
+   28  ls
+   29  echo "set history save on" > ~/.gdbinit
+   30  cat ~/gdbinit
+   31  cat ~/.gdbinit
+   32  make 
+   33  make check
+   34  chmod +x ref.out
+   35  make check
+   36  ./bin.a.out -c testcases/short1.rep
+   37  ./bin/a.out -c testcases/short1.rep
+   38  ./bin/a.out -t testcases/short1.rep
+   39  gdb bin/a.out
+   40  make clean
+   41  make debug
+   42  gdb bin/a.out
+   43  make clean
+   44  make all
+   45  make 
+   46  make check
+   47  make debug
+   48  make comp
+   49  make debug
+   50  gdb bin/a.out
+   51  make comp
+   52  make check > myout.txt
+   53  make comp > theout.txt
+   54  make comp
+   55  make clean
+   56  make debug 
+   57  gdb bin/a.out
+   58  make clean
+   59  make debug
+   60  make check
+   61  make 
+   62  make debug
+   63  make check
+   64  make comp
+   65  make clean
+   66  make check
+   67  make clean
+   68  make 
+   69  make check
+   70  echo "set history save on" > ~/.gdbinit
+   71  cat ~/.gdbinit
+   72  git clone git@github.com:victoriareddy/masteryf.git
+   73  git remote -v
+   74  make subway
+   75  make potbelly
+   76  make subway
+   77  make mikes
+   78  make potbelly
+   79  ./bin/sb -i testcases/catdel.trace
+   80  gdb bin/sb
+   81  make sammy 
+   82  make snarfs
+   83  make subway
+   84  make potbelly
+   85  gdb bin/sb
+   86  make snarfs
+   87  make potbelly
+   88  gdb bin/sb
+   89  make snarfs
+   90  make subway
+   91  make snarfs
+   92  make subway
+   93  make snarfs
+   94  make subway
+   95  make milse
+   96  make mikes
+   97  make cheba
+   98  make potbelly
+   99  gdb bin/sb
+  100  make potbelly
+  101  gdb bin/sb
+  102  make snarfs
+  103  make subway
+  104  make potbelly
+  105  make mikes
+  106  make potbelly
+  107  gdb bin/sb
+  108  make snarfs
+  109  make potbelly
+  110  make cheba
+  111  make mikes
+  112  ./bin/sb -i testcases/edges.trace
+  113  gdb bin/sb
+  114  make snarfs
+  115  make mikes
+  116  ./bin/sb -i testcases/edges.trace
+  117  history > shell_logs.txt
+  118  git add . 
+  119  git commit -m "c"
+  120  git push
+  121  cd ..
+  122  ls
+  123  rm -rf shared-repo-version-f-victoriareddy/
+  124  git clone git@github.com:CS429-FA2025/shared-repo-version-f-victoriareddy.git
+  125  pwd
+  126  make 
+  127  make clean
+  128  make debug
+  129  make check
+  130  make comp
+  131  make 
+  132  make all
+  133  make clean
+  134  make -o
+  135  make
+  136  ls
+  137  cd mastery-version-e-master
+  138  make
+  139  make tests
+  140  ./mini_ci testcases/basic_add.s
+  141  gdb mini_ci
+  142  make clean
+  143  make debug
+  144  gdb mini_ci
+  145  make clean
+  146  make 
+  147  make debug
+  148  make tests
+  149  make check
+  150  chmod +x mini_ci_reference
+  151  make check
+  152  make tests
+  153  make clean
+  154  make
+  155  make week2
+  156  make
+  157  make make clean
+  158  make clean
+  159  make 
+  160  make week2
+  161  ./se -h
+  162  ./se-lab-victoria -h
+  163  ./se-lab -h
+  164  make clean
+  165  make 
+  166  make clean
+  167  make 
+  168  ./se -h
+  169  ./se -i testcases/basics/add.in
+  170  ls
+  171  cd src
+  172  ls
+  173  ./se -h
+  174  ./test-se 
+  175  ls
+  176  ./se -i test-se
+  177  ./bin/se -h
+  178  ./bin/test-hw 
+  179  make week1
+  180  test-hw -h
+  181  test-hw
+  182  ./bin/test-hw 
+  183  make week1
+  184  make clean
+  185  make week1
+  186  git add . 
+  187  git commit -m "test"
+  188  git push
+  189  make clean
+  190  make test
+  191  make clean
+  192  make week2
+  193  pwd
+  194  make clean
+  195  make
+  196  make se
+  197  make week2
+  198  make clean
+  199  make week2
+  200  make clean
+  201  make 
+  202  bin/test-se -w2
+  203  bin/test-se -w 2
+  204  bin/test-se
+  205  make test
+  206  bin/test-se
+  207  bin/test-se -h
+  208  bin/test-se -v1
+  209  make clean
+  210  make 
+  211  make clean
+  212  make 
+  213  bin/test-se -h
+  214  bin/test-se -v
+  215  bin/test-se -v1
+  216  bin/test-se -v1
+  217  make clean
+  218  make
+  219  bin/test-se -v1
+  220  make clean
+  221  make
+  222  bin/test-se -v1
+  223  make clean
+  224  make 
+  225  bin/test-se -v1
+  226  make clean
+  227  make
+  228  bin/test-se -v1
+  229  bin/test-se v2
+  230  make clean
+  231  make 
+  232  make clean
+  233  make 
+  234  bin/test-se -v1
+  235  bin/test-se -v2
+  236  make clean
+  237  make
+  238  bin/test-se -v1
+  239  make clean
+  240  make 
+  241  ls
+  242  ls
+  243  cd afa25
+  244  git remote -v
+  245  make trex
+  246  make
+  247  pwd
+  248  ls
+  249  cd f2025e1-a-master
+  250  make
+  251  make trex
+  252  ./bin/orderlogs
+  253  ./bin/orderlogs -h
+  254  ./bin/orderlogs -f testcases
+  255  make raptor
+  256  make spinosaurus
+  257  make trex
+  258  make spinosaurus
+  259  touch .aicheck
+  260  make spinosaurus
+  261  make trex
+  262  make raptor
+  263  make trike
+  264  gdb ./bin/orderlogs
+  265  make trike
+  266  gdb ./bin/orderlogs
+  267  rm bin/main.o bin/parser.o bin/reorder.o bin/orderlogs
+  268  make trex
+  269  ls
+  270  cd f2025e1-a-master
+  271  make trex
+  272  make trike
+  273  gdb ./bin/orderlogs
+  274  rm bin/main.o bin/parser.o bin/reorder.o bin/orderlogs
+  275  make trex
+  276  make trike
+  277  git remote -v
+  278  git clone git@github.com:victoriareddy/afa25.git
+  279  git remote -v
+  280  pwd
+  281  ls
+  282  git clone git@github.com:victoriareddy/afa25.git
+  283  git clone git@github.com:victoriareddy/afa25.git
+  284  ls
+  285  cd afall25
+  286  ls
+  287  cd f2025e1-a-master
+  288  ls
+  289  make trex
+  290  make spinosaurus
+  291  make trex
+  292  make spinosaurus
+  293  make trex
+  294  make raptor
+  295  make trike
+  296  gdb ./bin/orderlogs
+  297  make -B trike
+  298  make trike
+  299  gdb ./bin/orderlogs
+  300  make spinosaurus
+  301  make trex
+  302  make raptor
+  303  make stego
+  304  chmod +x ref_order
+  305  make spinosaurus
+  306  make stego
+  307  make trike
+  308  gdb ./bin/orderlogs
+  309  make -B trike
+  310  make spinosaurus
+  311  make trike
+  312  gdb ./bin/orderlogs
+  313  make spinosaurus
+  314  make raptor
+  315  make stego
+  316  ./bin/orderlogs testcases/all_old
+  317  ./bin/orderlogs -f  testcases/all_old
+  318  make trike
+  319  gdb ./bin/orderlogs
+  320  ls
+  321  cd f2025e1-a-master
+  322  make spinosaurus
+  323  make trex
+  324  make trego
+  325  make raptor
+  326  git clone git@github.com:victoriareddy/afall25.git
+  327  ls
+  328  cd f2025e1-a-master
+  329  make spinosaurus
+  330  make trex
+  331  make stego
+  332  make trike
+  333  gdb ./bin/orderlogs
+  334  make -B trike
+  335  gdb ./bin/orderlogs
+  336  make spinosaurus
+  337  make stego
+  338  make spinosaurus
+  339  make trex
+  340  make raptor
+  341  make stego
+  342  make trike
+  343  gdb
+  344  gdb ./bin/orderlogs
+  345  make spinosaurus
+  346  make stego
+  347  git remote -v
+  348  ls
+  349  cd bfall25
+  350  ls
+  351  cd f2025e1-b-master
+  352  cd ..
+  353  cd ..
+  354  ls
+  355  cd f2025e1-b-master
+  356  git remote -v
+  357  make trex
+  358  make spinosaurus
+  359  make trex
+  360  make raptor
+  361  make stego
+  362  chmod +x bin/oldlogs
+  363  chmod +x ./bin/orderlogs
+  364  make spinosaurus
+  365  make stego
+  366  make trike
+  367  gdb ./bin/orderlogs
+  368  make -B trike
+  369  make trike
+  370  gdb ./bin/orderlogs
+  371  make spinosaurus
+  372  make stego
+  373  make make -B trike
+  374  make -B trike
+  375  make trike
+  376  gdb ./bin/orderlogs
+  377  make spinosaurus
+  378  make stego
+  379  chmod +x ./bin/orderlogs
+  380  make stego
+  381  make trike
+  382  gdb ./bin/orderlogs
+  383  make -B trike
+  384  gdb ./bin/orderlogs
+  385  make spinosaurus
+  386  chmod +x ./bin/orderlogs
+  387  make spinosaurus
+  388  make raptor
+  389  make stego
+  390  gdb ./bin/orderlogs
+  391  make -B trike
+  392  gdb ./bin/orderlogs
+  393  ./bin/orderlogs -f testcases/all_new > myout.txt
+  394  ./ref_order -f testcases/all_new > refout.txt
+  395  chmod +x ./ref_order
+  396  ./ref_order -f testcases/all_new > refout.txt
+  397  make stego
+  398  history >  shell_logs.txt
+  399  cat  shell_logs.txt
+  400  git add . 
+  401  git commit -m "a"
+  402  git push
+  403  git clone git@github.com:victoriareddy/bfall25.git
+  404  ls
+  405  cd f2025e1-c-master
+  406  git remote -v
+  407  make trex
+  408  make spinosaurus
+  409  make trex
+  410  chmod +x ./bin/orderlogs
+  411  chmod +x ./ref_order
+  412  make raptor
+  413  make trike
+  414  make -B trike
+  415  gdb ./bin/orderlogs
+  416  make spinosaurus
+  417  make raptor
+  418  make stego
+  419  make -B trike
+  420  gdb ./bin/orderlogs
+  421  make spinosaurus
+  422  make raptor
+  423  make stego
+  424  history > shell_logs.txt
+  425  cat shell_logs.txt
+  426  git add . 
+  427  git commit -m "c"
+  428  git push
+  429  git clone git@github.com:victoriareddy/cmast.git
+  430  git remote -v`
+  431  git remote -v
+  432  make subway
+  433  chmod +x ./bin/sb
+  434  chmod +x ./ref_sb
+  435  make subway
+  436  make mikes
+  437  run -f testcases/catdel.trace
+  438  make potbelly
+  439  gdb ./bin/sb
+  440  make subway
+  441  make cheba
+  442  make potbelly
+  443  gdb ./bin/sb
+  444  make -B potbelly
+  445  gdb ./bin/sb
+  446  make snargs
+  447  make snarfs
+  448  make subway
+  449  make mikes
+  450  make subway
+  451  make cheba
+  452  git clone git@github.com:victoriareddy/dmast.git
+  453  ls
+  454  cd f2025e2-e-master
+  455  git remote -v
+  456  make subway
+  457  make mikes
+  458  make cheba
+  459  make potbelly
+  460  make -B potbelly
+  461  gdb ./bin/sb
+  462  make snarfs
+  463  make mikes
+  464  make cheba
+  465  chmod +x ./bin/sb
+  466  chmod +x ./ref_sb
+  467  make snarfs
+  468  make cheba
+  469  make -B potbelly
+  470  gdb ./bin/sb
+  471  make snarfs
+  472  make mikes
+  473  make cheba
+  474  make snarfs
+  475  make mikes
+  476  make cheba
+  477  make snarfs
+  478  make mikes
+  479  make cheba
+  480  make -B potbelly
+  481  gdb ./bin/sb
+  482  ls
+  483  cd f2025e2-e-master
+  484  make subway
+  485  make -B potbelly
+  486  chmod +x ./bin/sb
+  487  chmod +x ./ref_sb
+  488  gdb ./bin/sb
+  489  make -B potbelly
+  490  gdb ./bin/sb
+  491  make snarfs
+  492  make subway
+  493  make mikes
+  494  make cheba
+  495  history > shell_logs.txt
+  496  cat  shell_logs.txt
+  497  git add .
+  498  git commit -m "s"
+  499  git push
+  500  pwd 
+  501  git remote -v
+  502  make subway
+  503  make mikes
+  504  make -B potbelly
+  505  gdb ./bin/sb
+  506  make snarfs
+  507  make mikes
+  508  make chebba
+  509  make snarfs
+  510  make subway
+  511  make mikes
+  512  make cheba
+  513  chmod +x ./bin/sb
+  514  chmod +x ./ref_sb
+  515  make snarfs
+  516  make cheba
+  517  history > shell_logs.txt

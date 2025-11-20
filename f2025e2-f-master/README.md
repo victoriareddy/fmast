@@ -2,22 +2,33 @@
 # You MUST Answer the following questions:
 **Git**:
 1. Paste exactly the output of `git remote -v` (10 words max)
-
+origin  git@github.com:victoriareddy/fmast.git (fetch)
+origin  git@github.com:victoriareddy/fmast.git (push)
 **Makefile**:
-1. What target compiles mini_ci with sufficient debug flags? (1 word max)
-2. Which target verifies your output is identical to the given reference? (1 word max)
+1. What target compiles mini_ci with sufficient debug flags? (1 word max) potbelly
+2. Which target verifies your output is identical to the given reference? (1 word max) cheba
 
 **Linux CLI**:
-1. At least one testcase in the testcases file fails, paste a full, single  command that runs a failing testcase: (5 words max)
+1. At least one testcase in the testcases file fails, paste a full, single  command that runs a failing testcase: (5 words max) run -i testcases/catdel.trace
 
 **GDB**:
 1. When running a failing testcase, what line does the program segfault at in its given state? Paste the line.(20 characters max)
+67          strcpy(res, sb->content);
 2. What is the call stack when the program segfaults in its given state? Paste the call stack output by GDB. (20 words max)
+ #0  __strcpy_avx2 ()
+    at ../sysdeps/x86_64/multiarch/strcpy-avx2.S:578
+#1  0x000055555555617b in sb_toString (sb=0x7ffff7fc5fe8)
+    at stringbuilder.c:67
+#2  0x000055555555543b in main ()
+(gdb) frame 1
+#1  0x000055555555617b in sb_toString (sb=0x7ffff7fc5fe8)
+    at stringbuilder.c:67
 
 **C**:
 1. What logic error caused the program to segfault? (10 words max) Note, "dereferencing null" is not sufficient.
+not enough space was allocated for the nul terminator when mallocing the string size
 2. Directly following this bug, how did you resolve the error? (10 words max)
-
+add 1 to the size for the. null terminator
 ## [IMPORTANT] After you SSH into a lab machine: Note that
 - **ALL git commands must be in the command line.**
 - **ALL gdb debugging must be in the command line.**
